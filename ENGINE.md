@@ -90,21 +90,20 @@ Never post an empty background when one of these is possible.
 
 <!-- INSIGHTS START -->
 ## PERFORMANCE INSIGHTS (auto, Metricool)
-Date: 2026-11-30. Window: 16-30 Nov, 70 feed posts (5 a day at 07, 09, 13, 15, 17 PKT), account is tiny (about 37 followers). Every signal below is weak.
-- Averages per post: reach 3.5, views 8.1, interactions 2.1 (mostly likes), 0 comments, 2 shares and 2 saves in total.
-- Caveat: reach grows with post age (16-17 Nov posts reach 6-7, 28-29 Nov posts 1-3), so raw top/bottom lists mirror age. Comparisons below use groups that span the same days.
-- Top 3 raw (reach/views): Pakistan v Sri Lanka Lahore preview (7/18), India v NZ 5th ODI result (7/17), Jack Alexy 100m free record (6/16). Bottom 3 are the newest posts (Josie Knight, Overton 5/12, Qatar GP), not informative.
+Date: 2026-12-01. Window: 17-30 Nov, 70 feed posts (5 a day at 07, 09, 13, 15, 17 PKT), tiny account (about 37 followers). All signals are weak.
+- Averages per post: reach 3.1, views 7.8, interactions 1.9 (mostly likes), 0 comments, 4 saves, 0 shares, 0 follows from posts.
+- Caveat: reach grows with post age (17-18 Nov posts reach 6-7, 29-30 Nov posts 0-2), so raw top/bottom lists mirror age. Groups below use posts from 17-24 Nov only (40 posts, same age).
+- Top 3 raw by reach: India v NZ 5th ODI result (7), England 3-2 Spain (7), Harry Brook and Buttler 233 record (7). Bottom 3: newest posts (Josie Knight record, Qatar GP preview, Davis Cup), not informative.
 DO MORE OF (weak signal):
-- Cricket: reach 4.25 over 16 posts vs 3.5 average, views 9.9, best topic. Pakistan and England angles lead.
-- World record posts: reach 3.6 over 28 posts, steady, keep the daily mix.
-- Short result-first titles with a number and a name (all top posts).
+- Cricket results: reach 4.5 over 8 posts vs 4.1 average. World record posts: 4.3 over 16 posts, steady daily mix. Tennis 4.2 over 6 posts.
+- Short result-first titles with a number and a name.
 DO LESS OF:
-- Football match reports and previews: reach 2.6 over 14 posts, lowest. Do not add more football slots.
-- NBA and NFL: 4 posts, reach 1.8 but interactions fine, ignore (too few).
-BEST HOURS (own slots, reach per post, 14 posts each): 09:00 (4.2), 07:00 (3.6), 15:00 (3.6). 13:00 (3.0) and 17:00 (2.9) weakest.
-- Metricool audience activity (Asia/Karachi): peak 10:00, then 11:00 and 12:00, second bump 18:00. Test moving 13:00 to 11:00 and 17:00 to 18:00.
+- Football reports and previews: reach 3.3 over 7 posts, lowest big group. Do not add football slots.
+- NBA and NFL: 2.0 reach over 2 posts, too few to judge.
+BEST HOURS (own slots, reach per post, 8 posts each): 09:00 (4.5), 07:00 (4.4), 15:00 (4.3). 13:00 (3.6) and 17:00 (3.4) weakest.
+- Metricool audience activity (Asia/Karachi): peak 10:00, then 11:00 and 12:00, second bump 18:00. Keep testing 11:00 for the 13:00 slot.
 CAPTION RULE OF THUMB:
-- Closing question vs none: same reach (3.5 vs 3.5) and interactions (2.2 vs 1.9), 0 comments either way. Keep 3 to 5 sentences, result first, a question is optional.
-FOLLOWERS: 38 on 16-17 Nov, 36 on 21-23 Nov, 37 from 24 Nov. Gained not reported, net -1 in 14 days, no growth trend.
+- Closing question vs none: reach 3.8 vs 4.3, interactions 1.8 vs 1.8. No benefit seen, a question is optional. Keep 3 to 5 sentences, result first.
+FOLLOWERS: 38 on 17 Nov, 37 on 29 Nov. Gained not reported by Metricool, net -1, no growth trend.
 LAYOUT: Metricool does not expose layout (LAYERED vs flag vs stadium), so no layout conclusion yet.
 <!-- INSIGHTS END -->
