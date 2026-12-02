@@ -1,4 +1,2 @@
-rec_gill @cf/black-forest-labs/flux-1-schnell ok
-rec_brook @cf/black-forest-labs/flux-1-schnell ok
-rec_kornev @cf/black-forest-labs/flux-1-schnell ok
-rec_vasquez @cf/black-forest-labs/flux-1-schnell ok
+dekock_sa @cf/black-forest-labs/flux-1-schnell ok
+marchand_wr @cf/black-forest-labs/flux-1-schnell ok
