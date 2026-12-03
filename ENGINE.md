@@ -90,20 +90,18 @@ Never post an empty background when one of these is possible.
 
 <!-- INSIGHTS START -->
 ## PERFORMANCE INSIGHTS (auto, Metricool)
-Date: 2026-12-02. Window: 18 Nov-1 Dec, 70 feed posts (5 a day at 07, 09, 13, 15, 17 PKT), tiny account (37 followers). All signals are weak.
-- Averages per post: reach 2.7, views 7.7, likes 2.3, 0 comments, 5 saves in total, 0 shares, 0 follows from posts.
-- Caveat: reach grows with post age (18-24 Nov posts reach 3.6, 25 Nov-1 Dec posts 1.9), so raw top/bottom lists mirror age. Hours below compare 18-24 Nov only (35 posts).
-- Top 3 by likes (4 each): Bears v Lions Thanksgiving, speed skating sprint record, Lille 2-1 Bayern. Bottom 3 by reach (0 to 1): Josie Knight record, Qatar GP preview, Lusail posts, all young, too early to judge.
-- Likes per post rose from 1.8 (first week) to 2.9 (second week): the only positive trend.
+Date: 2026-12-03. Window: 19 Nov-3 Dec, about 75 feed posts (5 a day at 07, 09, 13, 15, 17 PKT), tiny account (37 followers). All signals are weak.
+- Averages per post: views 7.5, interactions 2.4, 0 comments, 0 shares, 0 follows from posts. Reach per post is unreliable in the feed (below likes), so views are used.
+- Top views: Kawano race walk record (16), Curzan 100m back record (15), Duckett 133 (14), Djuraev weightlifting (12). Bottom views: Italy Davis Cup final (2), Harden 51 points (3), Knight pursuit record (4), Lusail GP preview (5).
 DO MORE OF (weak signal):
-- Cricket results (09:00 slot): reach 4.0 over 7 posts. World record posts (07:00, 15:00 slots): 4.0 over 14 posts, steady.
-- Football and NFL results with a clear twist (comeback, upset) got 3 to 4 likes, above the 2.3 average, in 3 posts.
+- World record posts: 4 of the top 8 by views, average 7.8 against 7.3 for news. Swimming, weightlifting and race walk records did best.
+- Cricket results with a big number in the first line (Duckett, Aneurin Donald, India 720) got 8 to 14 views.
 DO LESS OF:
-- Previews and fixture posts (Qatar GP, Thanksgiving, Champions League matchday): reach 0 to 2, but they are also the youngest. Not proven, do not add more.
-BEST HOURS (own slots, reach per post, age-matched, 7 posts each): 07:00 (4.1), 09:00 (4.0), 15:00 (3.9). 13:00 and 17:00 weakest (3.0 each). Slots are tied to topic, so hour and topic are mixed up.
+- Fixture previews and results that repeat an earlier post (Italy Davis Cup final, Lusail preview): 2 to 5 views.
+BEST HOURS (own slots, avg views, 16 posts each): 09:00 (8.3), 15:00 (8.1), 07:00 and 17:00 (7.5). 13:00 weakest (6.1). Topic and hour are mixed up, so weak signal.
 - Metricool audience activity (Asia/Karachi): peak 10:00, then 11:00 and 12:00, second bump 18:00. Keep testing 11:00 for the 13:00 slot.
 CAPTION RULE OF THUMB:
-- Closing question vs none (news posts): reach 2.8 vs 2.0, likes 2.3 vs 2.8, no clear benefit. Keep 3 to 5 sentences, result first, a question is optional.
-FOLLOWERS: 37 on 18 Nov, 37 on 1 Dec (dip to 36 on 21-23 Nov). Gained not reported by Metricool, net 0, no growth trend.
+- Closing question vs none (news): views 7.6 vs 6.5, interactions 2.4 vs 2.5, no clear benefit. Keep 3 to 5 sentences, result first, question optional.
+FOLLOWERS: 36 on 21-23 Nov, 37 from 24 Nov to 1 Dec. Net +1 in 14 days, no growth trend.
 LAYOUT: Metricool does not expose layout (LAYERED vs flag vs stadium), so no layout conclusion yet.
 <!-- INSIGHTS END -->
