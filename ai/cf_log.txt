@@ -1,2 +1,2 @@
-dekock_sa @cf/black-forest-labs/flux-1-schnell ok
-marchand_wr @cf/black-forest-labs/flux-1-schnell ok
+marsh_a @cf/black-forest-labs/flux-1-schnell ok
+marsh_b @cf/black-forest-labs/flux-1-schnell ok
