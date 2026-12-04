@@ -90,18 +90,19 @@ Never post an empty background when one of these is possible.
 
 <!-- INSIGHTS START -->
 ## PERFORMANCE INSIGHTS (auto, Metricool)
-Date: 2026-12-03. Window: 19 Nov-3 Dec, about 75 feed posts (5 a day at 07, 09, 13, 15, 17 PKT), tiny account (37 followers). All signals are weak.
-- Averages per post: views 7.5, interactions 2.4, 0 comments, 0 shares, 0 follows from posts. Reach per post is unreliable in the feed (below likes), so views are used.
-- Top views: Kawano race walk record (16), Curzan 100m back record (15), Duckett 133 (14), Djuraev weightlifting (12). Bottom views: Italy Davis Cup final (2), Harden 51 points (3), Knight pursuit record (4), Lusail GP preview (5).
+Date: 2026-12-04. Window: 20 Nov-4 Dec; averages use 65 posts (20 Nov-2 Dec). Tiny account (37 followers), all signals weak.
+- Averages per post: views 7.6, likes+comments+saves+shares about 2.7, 0 shares, 0 follows from posts. Reach is unreliable (below likes), so views are used.
+- Top 3 views: Kawano race walk record (16), Curzan backstroke record (15), Duckett 133 (14). Bottom 3: Italy Davis Cup final (2), Harden 51 points (3), Knight pursuit record (4).
 DO MORE OF (weak signal):
-- World record posts: 4 of the top 8 by views, average 7.8 against 7.3 for news. Swimming, weightlifting and race walk records did best.
-- Cricket results with a big number in the first line (Duckett, Aneurin Donald, India 720) got 8 to 14 views.
-DO LESS OF:
-- Fixture previews and results that repeat an earlier post (Italy Davis Cup final, Lusail preview): 2 to 5 views.
-BEST HOURS (own slots, avg views, 16 posts each): 09:00 (8.3), 15:00 (8.1), 07:00 and 17:00 (7.5). 13:00 weakest (6.1). Topic and hour are mixed up, so weak signal.
-- Metricool audience activity (Asia/Karachi): peak 10:00, then 11:00 and 12:00, second bump 18:00. Keep testing 11:00 for the 13:00 slot.
+- World record posts: avg 8.1 views vs 7.3 for news. Weightlifting, swimming and race walk records appear among the best.
+- Cricket results with a big score up front (Duckett, Donald, India 720, Overton) got 8 to 14 views.
+DO LESS OF (weak signal):
+- Davis Cup tie results (2 and 4 views).
+- Fixture previews with no new result (Lusail GP, Newcastle v Arsenal): 5 views each.
+BEST HOURS (own slots, avg views, 13 posts each): 15:00 (8.5), 09:00 (8.3), 07:00 (7.7). 13:00 weakest (6.1). Topic and hour are mixed up.
+- Metricool audience activity (Asia/Karachi): peak 10:00, then 11:00-12:00, second bump 18:00. Keep testing 11:00 for the 13:00 slot.
 CAPTION RULE OF THUMB:
-- Closing question vs none (news): views 7.6 vs 6.5, interactions 2.4 vs 2.5, no clear benefit. Keep 3 to 5 sentences, result first, question optional.
-FOLLOWERS: 36 on 21-23 Nov, 37 from 24 Nov to 1 Dec. Net +1 in 14 days, no growth trend.
-LAYOUT: Metricool does not expose layout (LAYERED vs flag vs stadium), so no layout conclusion yet.
+- Result first with the key number, 3 to 5 sentences. Closing question shows no clear benefit, keep it optional.
+FOLLOWERS: 36 on 20 Nov, 37 from 24 Nov to 2 Dec. Net +1, flat since 24 Nov.
+LAYOUT: Metricool does not expose layout (LAYERED vs flag vs stadium), so no layout conclusion.
 <!-- INSIGHTS END -->
